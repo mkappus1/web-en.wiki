@@ -1,0 +1,1 @@
+While machine translation is becoming more sophisticated, human translators remain irreplaceable. Machines struggle with nuances, idioms, and cultural references that only a human can fully understand.
