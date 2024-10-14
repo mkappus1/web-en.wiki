@@ -1,0 +1,1 @@
+While translation deals with written text, interpretation focuses on spoken language. Both require unique skills, and both are essential for clear communication across languages.
