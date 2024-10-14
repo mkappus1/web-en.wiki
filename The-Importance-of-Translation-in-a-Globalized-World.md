@@ -1,0 +1,1 @@
+Translation helps break down barriers between cultures and languages. In today's globalized world, it allows people from different parts of the world to communicate and understand one another.
