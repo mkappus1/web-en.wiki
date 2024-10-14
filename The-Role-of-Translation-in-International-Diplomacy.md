@@ -1,0 +1,1 @@
+In diplomacy, precise translation is crucial to avoid misunderstandings between countries. A mistranslation could lead to confusion or even escalate conflicts, highlighting the importance of accuracy.
