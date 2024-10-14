@@ -1,0 +1,1 @@
+Words can have different meanings depending on the context. A good translator always takes the broader context into account to ensure that the message is accurately reflected in the target language.
