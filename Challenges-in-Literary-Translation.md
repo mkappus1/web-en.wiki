@@ -1,1 +1,2 @@
 Translating literature is a challenging task. It requires not only linguistic skill but also a deep understanding of the culture and emotions conveyed by the original text to preserve its essence in the target language.
+[How Translation Promotes International Business](https://github.com/mkappus1/web-en/wiki/How-Translation-Promotes-International-Business)
