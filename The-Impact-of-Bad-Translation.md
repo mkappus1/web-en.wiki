@@ -1,0 +1,1 @@
+Poor translation can lead to misunderstandings, confusion, and even offensive misinterpretations. Accuracy and cultural sensitivity are vital in ensuring that the message is conveyed properly.
